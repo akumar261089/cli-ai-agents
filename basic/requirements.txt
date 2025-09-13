@@ -1,0 +1,3 @@
+# AI CLI Agent Dependencies
+chardet>=5.0.0       # Character encoding detection
+google-generativeai>=0.3.0  # Gemini API client
